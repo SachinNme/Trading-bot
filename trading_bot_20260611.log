@@ -1,0 +1,14 @@
+2026-06-11T03:36:22 | INFO     | trading_bot | Logging initialised → logs/trading_bot_20260611.log
+2026-06-11T03:36:22 | INFO     | trading_bot.client | BinanceFuturesClient initialised → https://testnet.binancefuture.com
+2026-06-11T03:36:22 | INFO     | trading_bot.orders | Submitting BUY MARKET order | symbol=BTCUSDT qty=0.001
+2026-06-11T03:36:22 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-11T03:36:22 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1781148982746}
+2026-06-11T03:36:22 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order | status: 400 | body: {"code":-2019,"msg":"Margin is insufficient."}
+2026-06-11T03:36:22 | ERROR    | trading_bot.orders | Order submission failed: Binance API Error -2019: Margin is insufficient.
+2026-06-11T03:41:54 | INFO     | trading_bot | Logging initialised → logs/trading_bot_20260611.log
+2026-06-11T03:41:54 | INFO     | trading_bot.client | BinanceFuturesClient initialised → https://testnet.binancefuture.com
+2026-06-11T03:41:54 | INFO     | trading_bot.orders | Submitting BUY MARKET order | symbol=BTCUSDT qty=0.001
+2026-06-11T03:41:54 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-11T03:41:54 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1781149314935}
+2026-06-11T03:41:55 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order | status: 200 | body: {"orderId":14685350490,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"USqVFaTBTMvzLpzZ1EV0j4","price":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1781149315042}
+2026-06-11T03:41:55 | INFO     | trading_bot.orders | Order accepted | orderId=14685350490 status=NEW executedQty=0.0000 avgPrice=0
